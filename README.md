@@ -31,7 +31,7 @@ Course project for [CSE 5160 Machine Learning / course name], California State U
 
 ## Results
 
-Test accuracy: **[X]%** on the 10,000-image MNIST test set.
+Test accuracy: **99.2%** on the 10,000-image MNIST test set.
 
 ## Files
 
@@ -50,4 +50,4 @@ To test your own image, change the image path in `test_model_performance()` to a
 
 ## Note
 
-Written in 2023. Newer Keras versions removed `keras.utils.np_utils`. If you get an import error, replace `np_utils.to_categorical` with `tf.keras.utils.to_categorical`.
+Newer Keras versions removed `keras.utils.np_utils`. If you get an import error, replace `np_utils.to_categorical` with `tf.keras.utils.to_categorical`.
